@@ -1,6 +1,6 @@
 {
-  "version": 128,
-  "publishedAt": "2026-11-30T12:43:23+09:00",
+  "version": 129,
+  "publishedAt": "2026-11-30T21:58:22+09:00",
   "appVersion": "0.9.11",
   "mode": "normal",
   "notice": "",
@@ -173,24 +173,24 @@
   },
   "news": [
     {
-      "id": "ca806f0014",
+      "id": "6a3065e35a",
       "cat": "tech",
-      "title": "셀렉트스타, AI 모델 성능·안전성 비교하는 리더보드 공개",
-      "summary": "셀렉트스타가 인공지능 모델의 성능과 안전성을 비교해 기업이 업무에 적합한 모델을 선택할 수 있도록 돕는 리더보드를 공개했다.",
-      "source": "ZDNet Korea",
+      "title": "리퀴드 AI, 11일 만에 의사결정 모델 업데이트…가격 유지·성능 개선",
+      "summary": "리퀴드 AI가 고객 문의 분류와 문서 정보 추출 등 반복적인 판단 업무에 특화한 ‘d1.3 울트라’를 출시했다.",
+      "source": "AI타임스",
       "date": "2026-11-30",
-      "link": "https://zdnet.co.kr/view/?no=20261130104451",
-      "until": "2026-12-03T10:44:51+09:00"
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=217947",
+      "until": "2026-12-03T17:39:00+09:00"
     },
     {
-      "id": "268daa4c05",
+      "id": "75f46a5371",
       "cat": "society",
-      "title": "\"'AI 소비자 역량' 점수 62.8점…10명 중 7명, 거래·정보 불편\"",
-      "summary": "인공지능 서비스 이용이 일상화됐지만 AI가 제공하는 정보를 제대로 판단하거나 이용 과정에서 발생한 문제...",
-      "source": "연합뉴스",
+      "title": "중국도 AI 안전성 외부 검증…딥시크, 독립기관 평가 공개",
+      "summary": "중국에서도 첨단 AI 모델의 안전성을 개발사 밖 전문기관이 검증하는 사례가 이어지고 있다.",
+      "source": "AI타임스",
       "date": "2026-11-30",
-      "link": "https://www.yna.co.kr/view/AKR20261129029100030",
-      "until": "2026-12-03T12:00:19+09:00"
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=217923",
+      "until": "2026-12-03T18:07:00+09:00"
     },
     {
       "id": "6c32ecdda3",
@@ -203,14 +203,14 @@
       "until": "2026-12-03T11:20:00+09:00"
     },
     {
-      "id": "ee5d24e3fb",
+      "id": "176d890625",
       "cat": "science",
-      "title": "텐센트, AI로 비만·암 치료 후보물질 설계…네이처에 연구 성과",
-      "summary": "중국 텐센트가 AI를 이용해 두 개의 치료 표적에 동시에 작용하는 새로운 약물 후보물질을 설계하는 데 성공했다.",
-      "source": "AI타임스",
-      "date": "2026-11-28",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=217890",
-      "until": "2026-12-01T09:11:00+09:00"
+      "title": "삼성, 북미영상의학회서 고정밀 AI 기반 영상진단 솔루션 선보여",
+      "summary": "삼성전자 의료기기사업부와 삼성메디슨은 다음 달 3일까지 닷새간 미국 시카고에서 열리는 북미영상의학회(RSNA ...",
+      "source": "연합뉴스",
+      "date": "2026-11-30",
+      "link": "https://www.yna.co.kr/view/AKR20261130025400003",
+      "until": "2026-12-03T08:51:28+09:00"
     }
   ],
   "promoSound": true,
