@@ -1,6 +1,6 @@
 {
-  "version": 126,
-  "publishedAt": "2026-11-29T14:00:05+09:00",
+  "version": 127,
+  "publishedAt": "2026-11-30T12:38:09+09:00",
   "appVersion": "0.9.11",
   "mode": "normal",
   "notice": "",
@@ -173,34 +173,34 @@
   },
   "news": [
     {
-      "id": "a6ec1e2c5c",
+      "id": "ca806f0014",
       "cat": "tech",
-      "title": "프리즘ML, 5.9GB AI 모델 '본사이 2.5' 출시...코딩·에이전트 성능 대폭 향상",
-      "summary": "프리즘ML이 270억개 매개변수 규모의 AI 모델을 5.9GB로 압축한 오픈웨이트 모델을 출시했다.",
-      "source": "AI타임스",
-      "date": "2026-11-28",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=217893",
-      "until": "2026-12-01T16:20:00+09:00"
-    },
-    {
-      "id": "bce003aa9e",
-      "cat": "society",
-      "title": "학교서 AI 써도 될까…구글·美교육당국, AI 기능 두고 갈등",
-      "summary": "김경윤 특파원 = 미국 학교에서 인공지능 사용을 두고 빅테크 기업 구글과 교육 당국 간의 갈등이 깊어지고 있다.",
-      "source": "연합뉴스",
-      "date": "2026-11-28",
-      "link": "https://www.yna.co.kr/view/AKR20261128023900075",
-      "until": "2026-12-01T10:21:55+09:00"
-    },
-    {
-      "id": "f791dcf00c",
-      "cat": "economy",
-      "title": "AI에 일자리 뺏길라…직원 10명 중 3명 \"AI 도입 방해\"",
-      "summary": "기업들이 생산성을 높이기 위해 인공지능 도입에 속도를 내고 있지만 정작 이를 사용하는 직원들이 걸림돌이 되는 경우도 적지 않은 것으로 나타났다.",
+      "title": "셀렉트스타, AI 모델 성능·안전성 비교하는 리더보드 공개",
+      "summary": "셀렉트스타가 인공지능 모델의 성능과 안전성을 비교해 기업이 업무에 적합한 모델을 선택할 수 있도록 돕는 리더보드를 공개했다.",
       "source": "ZDNet Korea",
-      "date": "2026-11-29",
-      "link": "https://zdnet.co.kr/view/?no=20261128215748",
-      "until": "2026-12-02T12:30:17+09:00"
+      "date": "2026-11-30",
+      "link": "https://zdnet.co.kr/view/?no=20261130104451",
+      "until": "2026-12-03T10:44:51+09:00"
+    },
+    {
+      "id": "268daa4c05",
+      "cat": "society",
+      "title": "\"'AI 소비자 역량' 점수 62.8점…10명 중 7명, 거래·정보 불편\"",
+      "summary": "인공지능 서비스 이용이 일상화됐지만 AI가 제공하는 정보를 제대로 판단하거나 이용 과정에서 발생한 문제...",
+      "source": "연합뉴스",
+      "date": "2026-11-30",
+      "link": "https://www.yna.co.kr/view/AKR20261129029100030",
+      "until": "2026-12-03T12:00:19+09:00"
+    },
+    {
+      "id": "6c32ecdda3",
+      "cat": "economy",
+      "title": "와포, AI 브라우저 '스노피' 출시...웹 업무 자동화·코딩 지원",
+      "summary": "AI 전문 와포가 웹 검색부터 쇼핑, 예약, 문서 작성, 코딩까지 자연어 명령으로 처리하는 AI 브라우저를 선보였다.",
+      "source": "AI타임스",
+      "date": "2026-11-30",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=217924",
+      "until": "2026-12-03T11:20:00+09:00"
     },
     {
       "id": "ee5d24e3fb",
@@ -256,6 +256,20 @@
       "end": "2027-01-29",
       "grades": "",
       "holiday": true
+    },
+    {
+      "name": "종업식",
+      "start": "2027-02-05",
+      "end": "2027-02-05",
+      "grades": "1·2학년",
+      "holiday": false
+    },
+    {
+      "name": "졸업식",
+      "start": "2027-02-05",
+      "end": "2027-02-05",
+      "grades": "3학년",
+      "holiday": false
     }
   ],
   "newsControlRequestId": "",
