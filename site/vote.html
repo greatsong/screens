@@ -89,6 +89,22 @@ const img = (name) => `<img src="${src(name)}" data-fb="${fb(name)}" alt="" oner
 const store = { get(k, d) { try { const v = localStorage.getItem(k); return v === null ? d : JSON.parse(v); } catch (e) { return d; } },
   set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { /* 기록만 생략 */ } } };
 const state = { api: '', days: {}, votes: {}, best: null, rankOn: false, mine: store.get('dgs.vote.mine', {}) };
+// 보기: ?view=today 오늘 메뉴만, ?view=week 이번 주(월~금) 메뉴, 없으면 오늘부터 앞으로 나올 메뉴(스탠바이미 QR 기본)
+const VIEW = ({ today: 'today', week: 'week' })[new URLSearchParams(location.search).get('view')] || '';
+function range() {
+  const now = Date.now(), today = ymd(now);
+  if (VIEW === 'today') return [today, today];
+  if (VIEW === 'week') {
+    const wd = dow(today), mon = now - ((wd + 6) % 7) * 86400000;   // 이번 주 월요일(일요일이면 지난 월요일)
+    return [ymd(mon), ymd(mon + 4 * 86400000)];
+  }
+  return [today, ymd(now + 21 * 86400000)];
+}
+if (VIEW) {
+  const t = VIEW === 'today' ? '오늘 급식 투표' : '이번 주 급식 투표';
+  document.title = t + ' · 당곡고';
+  document.querySelector('h1').textContent = t;
+}
 
 function devId() {
   let id = store.get('dgs.vote.dev', '');
@@ -107,7 +123,7 @@ function renderTop() {
   Object.keys(state.days).forEach((k) => state.days[k].forEach((d) => { const n = count(k, d); if (n) list.push({ k, d, n }); }));
   list.sort((a, b) => b.n - a.n);
   const top = list.slice(0, 3);
-  document.getElementById('top').innerHTML = '<h2>이번 주 인기 메뉴</h2>' + (top.length
+  document.getElementById('top').innerHTML = '<h2>' + (VIEW === 'today' ? '오늘 인기 메뉴' : '이번 주 인기 메뉴') + '</h2>' + (top.length
     ? '<ol>' + top.map((x, i) => `<li><span class="rk">${i + 1}</span>${img(x.d)}<span>${esc(x.d)}</span><span class="n">${HEART} ${x.n}</span></li>`).join('') + '</ol>'
     : '<p class="empty">아직 하트가 없습니다. 첫 하트를 눌러 주세요.</p>');
 }
@@ -125,14 +141,14 @@ function renderBest() {
     `<li><span class="rk r${i + 1}">${i + 1}</span>${img(x.k)}<span>${esc(x.k)}</span><span class="n">${HEART} ${x.n}</span></li>`).join('') + '</ol>';
 }
 function renderDays() {
-  const today = ymd(Date.now()), tomorrow = ymd(Date.now() + 86400000);
+  const today = ymd(Date.now()), tomorrow = ymd(Date.now() + 86400000), yesterday = ymd(Date.now() - 86400000);
   const keys = Object.keys(state.days).sort();
   document.getElementById('days').innerHTML = keys.length ? keys.map((k) => `
     <section class="day${k === today ? ' today' : ''}">
-      <h3><b>${k === today ? '오늘' : k === tomorrow ? '내일' : WD[dow(k)] + '요일'}</b><span>${+k.slice(4, 6)}월 ${+k.slice(6, 8)}일</span></h3>
+      <h3><b>${k === today ? '오늘' : k === tomorrow ? '내일' : k === yesterday ? '어제' : WD[dow(k)] + '요일'}</b><span>${+k.slice(4, 6)}월 ${+k.slice(6, 8)}일</span></h3>
       <div class="dishes">${state.days[k].map((d) => `<button class="dish${state.mine[k + '|' + d] ? ' on' : ''}" data-k="${esc(k)}" data-d="${esc(d)}">
         ${img(d)}<span>${esc(d)}</span><span class="cnt">${HEART} ${count(k, d)}</span></button>`).join('')}</div>
-    </section>`).join('') : '<p class="msg">앞으로 나온 급식 정보가 없습니다.</p>';
+    </section>`).join('') : '<p class="msg">' + (VIEW === 'today' ? '오늘은 급식 정보가 없습니다.' : VIEW === 'week' ? '이번 주 급식 정보가 없습니다.' : '앞으로 나온 급식 정보가 없습니다.') + '</p>';
 }
 
 document.getElementById('days').addEventListener('click', (e) => {
@@ -157,9 +173,9 @@ fetch('content.json?t=' + Date.now()).then((r) => r.json()).then((c) => {
   state.api = (c.vote && c.vote.api) || '';
   state.rankOn = (c.items || []).some((i) => i && i.id === 'mealrank');
   const m = c.meal || {};
-  const today = ymd(Date.now()), to = ymd(Date.now() + 21 * 86400000);
+  const [from, to] = range();
   const meals = fetch('https://open.neis.go.kr/hub/mealServiceDietInfo?Type=json&pIndex=1&pSize=5&ATPT_OFCDC_SC_CODE=' + encodeURIComponent(m.office) +
-    '&SD_SCHUL_CODE=' + encodeURIComponent(m.school) + '&MLSV_FROM_YMD=' + today + '&MLSV_TO_YMD=' + to).then((r) => r.json()).then((d) => {
+    '&SD_SCHUL_CODE=' + encodeURIComponent(m.school) + '&MLSV_FROM_YMD=' + from + '&MLSV_TO_YMD=' + to).then((r) => r.json()).then((d) => {
     const box = d.mealServiceDietInfo;
     ((box && box[1] && box[1].row) || []).forEach((r) => {
       if (String(r.MMEAL_SC_CODE) !== '2') return;
