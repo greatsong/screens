@@ -8,7 +8,7 @@
 (function () {
   'use strict';
 
-  const APP_VERSION = '0.9.13';
+  const APP_VERSION = '0.9.14';
   const ROLE_LABEL = { a: 'A · 소식', b: 'B · 깊이 보기' };
   // 작품 카드 배지(선생님·1·2·3학년). 아이콘은 Codex CLI가 그린 site/icons/*.svg를 그대로 넣었다.
   const MAKER_BADGE = {
@@ -476,6 +476,7 @@
       maybeLoadMeal();
       maybeLoadVotes();
     }
+    if (Date.now() < VOTE_FAST_UNTIL) maybeLoadVotes();   // 수업 주간에는 분 단위가 아니라 5초 간격으로 확인
     renderPlayer();
     // 작품 체험 중에는 뒤에 가려진 카드를 넘기거나 다시 그리지 않는다. 작품(iframe)은 이 화면과 같은 스레드에서 돌아가므로
     // 뒤에서 카드가 바뀔 때마다 작품이 멈춘다(느린 기기에서는 한 번에 1초 가까이. 게임에서는 그동안 누른 것이 늦게 처리됐다)
@@ -1636,10 +1637,13 @@
     }
     return id;
   }
+  const VOTE_FAST_UNTIL = Date.UTC(2026, 11, 8, 15, 0);   // 2026-12-09 00:00 KST
   function maybeLoadVotes(force) {
     const c = state.content;
     if (!c || !c.vote || !c.vote.api || state.voteBusy) return;
-    if (!force && Date.now() - state.voteAt < 60000) return;
+    // 수업 주간(2026-12-01~12-08)에는 휴대폰 하트가 바로 보이도록 5초마다, 그 뒤에는 1분마다 받는다
+    const gap = Date.now() < VOTE_FAST_UNTIL ? 5000 : 60000;
+    if (!force && Date.now() - state.voteAt < gap) return;
     state.voteBusy = true;
     state.voteAt = Date.now();
     const ctrl = typeof AbortController === 'function' ? new AbortController() : null;
