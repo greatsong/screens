@@ -7,3 +7,4 @@ logged_at,kind,base_at,note
 2026-11-23T19:55,forecast,2026-11-23T19:00,연결 실패 URLError
 2026-11-24T21:38,forecast,2026-11-24T21:00,응답 형식 오류
 2026-11-26T08:10,forecast,2026-11-26T08:00,연결 실패 URLError
+2026-11-30T20:51,forecast,2026-11-30T20:00,연결 실패 URLError
