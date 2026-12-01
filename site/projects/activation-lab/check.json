@@ -1,11 +1,11 @@
 {
   "id": "activation-lab",
   "target": "wide",
-  "checkedAt": "2026-11-30T12:43:02+09:00",
+  "checkedAt": "2026-12-01T20:13:39+09:00",
   "url": "https://activation-lab.vercel.app/",
   "finalUrl": "https://activation-lab.vercel.app/",
   "http": 200,
-  "responseMs": 122,
+  "responseMs": 83,
   "fingerprint": "f779780f0659e550",
   "frame": {
     "allowed": true,
@@ -16,7 +16,7 @@
       "ok": true,
       "image": "wide.jpg",
       "title": "활성화 함수 실험실 — 공간의 휘어짐과 기울기 소실",
-      "loadMs": 3772,
+      "loadMs": 2687,
       "errors": [],
       "stats": {
         "text": 1192,
