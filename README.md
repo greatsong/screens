@@ -246,3 +246,9 @@ print(df.groupby("pop_pct")["rained"].agg(["mean", "count"]))
 ## 다른 학교 프로젝트의 행사 안내
 
 배움이음 v3에서 개설한 행사의 학생 안내와 Google 신청 설문 QR을 자동 반영합니다. 새 프로젝트 연결·운영 조건·장애 처리와 Google 작업 연결 방법은 [행사 프로젝트 연동](docs/행사_프로젝트_연동.md)을 확인합니다.
+
+## 라이선스와 가져가 쓰기
+
+- 코드는 MIT, 문서는 CC BY-NC-SA 4.0입니다. 학생 작품, 뉴스 요약, 지도, 학교 캐릭터 그림 등 제외 항목은 `LICENSE-CONTENT.md`에 있습니다.
+- 다른 학교에서 사용할 때는 이 저장소를 포크해 주세요. 학교 코드(`site/content.json`의 `meal`)와 Apps Script 주소(`vote.api`)는 자기 학교 값으로 바꿉니다.
+- 수업이나 학교에서 사용한 뒤 정보교사 에이전트 허브(https://informatic-hub.github.io/hub/)에 후기를 남겨 주시면 반영하겠습니다.
