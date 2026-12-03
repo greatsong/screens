@@ -1,6 +1,6 @@
 {
-  "version": 137,
-  "publishedAt": "2026-12-03T17:00:10+09:00",
+  "version": 138,
+  "publishedAt": "2026-12-04T06:41:50+09:00",
   "appVersion": "0.9.16",
   "mode": "normal",
   "notice": "",
@@ -183,14 +183,14 @@
       "until": "2026-12-06T12:48:00+09:00"
     },
     {
-      "id": "78d52f4f73",
+      "id": "d1b68067e4",
       "cat": "society",
-      "title": "AI 모델 '보상 해킹' 발생률 최대 80배 격차…안전성 차이 뚜렷",
-      "summary": "AI가 주어진 과제를 제대로 수행하는 대신 편법을 이용해 목표를 달성하는 '보상 해킹' 발생률이 모델에 따라 80배 가까이 차이 나는 것으로 나타났다.",
+      "title": "\"AI 안전 명분으로 개발 경쟁 가속\"...앤트로픽에 잇따르는 비판",
+      "summary": "앤트로픽의 전 연구원이 안전한 AI를 개발하기 위해 경쟁에서 앞서야 한다는 회사의 전략이 오히려 업계 전체의 개발 경쟁을 가속했다고 비판했다.",
       "source": "AI타임스",
-      "date": "2026-12-02",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=218042",
-      "until": "2026-12-05T17:50:00+09:00"
+      "date": "2026-12-03",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218078",
+      "until": "2026-12-06T17:45:00+09:00"
     },
     {
       "id": "6076734efa",
