@@ -249,6 +249,6 @@ print(df.groupby("pop_pct")["rained"].agg(["mean", "count"]))
 
 ## 라이선스와 가져가 쓰기
 
-- 코드는 MIT, 문서는 CC BY-NC-SA 4.0입니다. 학생 작품, 뉴스 요약, 지도, 학교 캐릭터 그림 등 제외 항목은 `LICENSE-CONTENT.md`에 있습니다.
+- 코드는 MIT, 문서와 캐릭터·아이콘·홍보 영상은 CC BY-NC-SA 4.0입니다. 버스 지도는 OpenStreetMap 출처를 표시하면 사용할 수 있고, 뉴스는 각 언론사의 글입니다. 빠지는 것은 학생 작품과 학교 교표뿐이며 자세한 범위는 `LICENSE-CONTENT.md`에 있습니다.
 - 다른 학교에서 사용할 때는 이 저장소를 포크해 주세요. 학교 코드(`site/content.json`의 `meal`)와 Apps Script 주소(`vote.api`)는 자기 학교 값으로 바꿉니다.
-- 수업이나 학교에서 사용한 뒤 정보교사 에이전트 허브(https://informatic-hub.github.io/hub/)에 후기를 남겨 주시면 반영하겠습니다.
+- 수업이나 학교에서 사용한 뒤 함께 자라기 커뮤니티 허브(https://informatic-hub.github.io/hub/)에 후기를 남겨 주시면 반영하겠습니다.
