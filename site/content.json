@@ -1,6 +1,6 @@
 {
-  "version": 136,
-  "publishedAt": "2026-12-03T10:40:04+09:00",
+  "version": 137,
+  "publishedAt": "2026-12-03T17:00:10+09:00",
   "appVersion": "0.9.16",
   "mode": "normal",
   "notice": "",
@@ -173,44 +173,44 @@
   },
   "news": [
     {
-      "id": "d468943d5f",
+      "id": "fb7eb6173e",
       "cat": "tech",
-      "title": "업스테이지, 한국어 AI 답변 최신성 평가 도구 2종 공개",
-      "summary": "업스테이지는 거대언어모델이 한국어 질문에 최신 정보를 반영해 답하는지 평가하는 벤치마크 2종을 구축해...",
-      "source": "연합뉴스",
+      "title": "구글, '제미나이 4 라이브' 공개...오픈AI 음성 모델 가격의 5분의 1",
+      "summary": "구글이 실시간 음성 대화와 통역에 특화한 AI 모델 '제미나이 4 라이브'와 '제미나이 4 라이브 트랜슬레이트'를 공개했다.",
+      "source": "AI타임스",
       "date": "2026-12-03",
-      "link": "https://www.yna.co.kr/view/AKR20261203036300017",
-      "until": "2026-12-06T09:08:23+09:00"
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218059",
+      "until": "2026-12-06T12:48:00+09:00"
     },
     {
-      "id": "98ad197721",
+      "id": "78d52f4f73",
       "cat": "society",
-      "title": "AI 활용 성과 1순위는 보안과 거버넌스...데이터 앞서",
-      "summary": "AI 활용 성과는 AI 성능이나 풍족한 예산보다 ‘보안∙거버넌스’와 ‘정비된 데이터’가 좌우한다는 인식이 높은 것으로 나타났다.",
-      "source": "ZDNet Korea",
-      "date": "2026-12-03",
-      "link": "https://zdnet.co.kr/view/?no=20261203075536",
-      "until": "2026-12-06T07:55:36+09:00"
-    },
-    {
-      "id": "0762381853",
-      "cat": "economy",
-      "title": "원주 의료기기 산업 인공지능 전환 본격화…내년 국비 확보",
-      "summary": "강원 원주지역 의료기기 산업의 인공지능 전환을 위한 사전 실증사업 예산 32억원이 내년도 정부 예산에 새로 반...",
-      "source": "연합뉴스",
-      "date": "2026-12-03",
-      "link": "https://www.yna.co.kr/view/AKR20261203063200062",
-      "until": "2026-12-06T10:04:40+09:00"
-    },
-    {
-      "id": "7141dd8028",
-      "cat": "science",
-      "title": "정부, AI 홍수예보 해외 적용 추진…동남아 연구서 예측오차 최대 13.8% 감소",
-      "summary": "정부가 유엔환경계획과 협력해 아시아 개발도상국의 홍수 예·경보에 AI 기술을 활용하는 방안을 추진한다.",
+      "title": "AI 모델 '보상 해킹' 발생률 최대 80배 격차…안전성 차이 뚜렷",
+      "summary": "AI가 주어진 과제를 제대로 수행하는 대신 편법을 이용해 목표를 달성하는 '보상 해킹' 발생률이 모델에 따라 80배 가까이 차이 나는 것으로 나타났다.",
       "source": "AI타임스",
       "date": "2026-12-02",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=218013",
-      "until": "2026-12-05T15:09:00+09:00"
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218042",
+      "until": "2026-12-05T17:50:00+09:00"
+    },
+    {
+      "id": "6076734efa",
+      "cat": "economy",
+      "title": "AWS, '클로드' 온프레미스로 첫 제공...오픈AI와도 협력 확대",
+      "summary": "아마존웹서비스가 앤트로픽의 '클로드'를 기업 자체 데이터센터에서 실행할 수 있도록 지원한다.",
+      "source": "AI타임스",
+      "date": "2026-12-03",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218062",
+      "until": "2026-12-06T13:08:00+09:00"
+    },
+    {
+      "id": "a44fdf1b58",
+      "cat": "science",
+      "title": "광주 GPU 지원받은 고려대, 맥파 분석 AI 개발…비교 평가 18개 중 12개 최고점",
+      "summary": "광주 국가AI데이터센터의 GPU 지원을 받은 고려대학교 연구진이 맥파를 분석해 심박수와 혈압 등 다양한 건강정보를 추정하는 AI 모델을 개발했다.",
+      "source": "AI타임스",
+      "date": "2026-12-03",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218046",
+      "until": "2026-12-06T11:58:00+09:00"
     }
   ],
   "promoSound": true,
