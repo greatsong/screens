@@ -1,6 +1,6 @@
 {
-  "version": 140,
-  "publishedAt": "2026-12-04T12:56:15+09:00",
+  "version": 141,
+  "publishedAt": "2026-12-04T20:10:40+09:00",
   "appVersion": "0.9.16",
   "mode": "normal",
   "notice": "",
@@ -183,34 +183,34 @@
       "until": "2026-12-07T11:58:00+09:00"
     },
     {
-      "id": "6f502afc5d",
+      "id": "d8151b15b3",
       "cat": "society",
-      "title": "대우건설, 측량부터 안전관리까지…AI 기반 혁신기술 선보여",
-      "summary": "대우건설은 지난달 말 경기도 고양시 킨텍스에서 열린 '2026 스마트건설·안전·AI EXPO'에 참가해 협력사...",
+      "title": "AI 활용곡이 1위하는 시대…저작권법 개정 논의 토론회",
+      "summary": "인공지능을 활용한 노래가 각종 음악 차트에서 1위를 하는 시대, 이에 걸맞은 저작권법 개정을 논의하는 ...",
       "source": "연합뉴스",
       "date": "2026-12-04",
-      "link": "https://www.yna.co.kr/view/AKR20261204056200003",
-      "until": "2026-12-07T10:10:07+09:00"
+      "link": "https://www.yna.co.kr/view/AKR20261204147800005",
+      "until": "2026-12-07T17:15:15+09:00"
     },
     {
-      "id": "6076734efa",
+      "id": "3c0ac491f2",
       "cat": "economy",
-      "title": "AWS, '클로드' 온프레미스로 첫 제공...오픈AI와도 협력 확대",
-      "summary": "아마존웹서비스가 앤트로픽의 '클로드'를 기업 자체 데이터센터에서 실행할 수 있도록 지원한다.",
-      "source": "AI타임스",
-      "date": "2026-12-03",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=218062",
-      "until": "2026-12-06T13:08:00+09:00"
+      "title": "기술의 GAC, 세계를 잇다: 2026 글로벌 인공지능 제조전자 박람회서 세계적 수준의 GAC 스마트 제조 품질 선보여",
+      "summary": "마카오 2026년 12월 4일 /PRNewswire/ -- 12월 3일 마카오 코타이 엑스포에서 2026 글로벌 인공지능 제조전자 박람회가 개막했다.",
+      "source": "ZDNet Korea",
+      "date": "2026-12-04",
+      "link": "https://zdnet.co.kr/view/?no=20261204171002",
+      "until": "2026-12-07T17:10:02+09:00"
     },
     {
-      "id": "a44fdf1b58",
+      "id": "21befb7649",
       "cat": "science",
-      "title": "광주 GPU 지원받은 고려대, 맥파 분석 AI 개발…비교 평가 18개 중 12개 최고점",
-      "summary": "광주 국가AI데이터센터의 GPU 지원을 받은 고려대학교 연구진이 맥파를 분석해 심박수와 혈압 등 다양한 건강정보를 추정하는 AI 모델을 개발했다.",
-      "source": "AI타임스",
-      "date": "2026-12-03",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=218046",
-      "until": "2026-12-06T11:58:00+09:00"
+      "title": "메타, 스마트워치 개발 재개…AI 에이전트 '뮤즈' 탑재",
+      "summary": "메타가 스마트워치 개발 계획을 재개했다.",
+      "source": "ZDNet Korea",
+      "date": "2026-12-04",
+      "link": "https://zdnet.co.kr/view/?no=20261204090751",
+      "until": "2026-12-07T17:02:15+09:00"
     }
   ],
   "promoSound": true,
