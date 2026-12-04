@@ -1,6 +1,6 @@
 {
-  "version": 139,
-  "publishedAt": "2026-12-04T06:51:06+09:00",
+  "version": 140,
+  "publishedAt": "2026-12-04T12:56:15+09:00",
   "appVersion": "0.9.16",
   "mode": "normal",
   "notice": "",
@@ -173,24 +173,24 @@
   },
   "news": [
     {
-      "id": "fb7eb6173e",
+      "id": "c4c9c1b90e",
       "cat": "tech",
-      "title": "구글, '제미나이 4 라이브' 공개...오픈AI 음성 모델 가격의 5분의 1",
-      "summary": "구글이 실시간 음성 대화와 통역에 특화한 AI 모델 '제미나이 4 라이브'와 '제미나이 4 라이브 트랜슬레이트'를 공개했다.",
+      "title": "딥시크, AI 안전 문제로 고성능 모델의 오픈웨이트 공개 제한 방침",
+      "summary": "딥시크가 사이버 공격과 화학·생물학적 위협 등 안전 문제를 이유로 고위험 AI 모델의 가중치 공개를 제한할 수 있는 기준을 마련했다.",
       "source": "AI타임스",
-      "date": "2026-12-03",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=218059",
-      "until": "2026-12-06T12:48:00+09:00"
+      "date": "2026-12-04",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218098",
+      "until": "2026-12-07T11:58:00+09:00"
     },
     {
-      "id": "d1b68067e4",
+      "id": "6f502afc5d",
       "cat": "society",
-      "title": "\"AI 안전 명분으로 개발 경쟁 가속\"...앤트로픽에 잇따르는 비판",
-      "summary": "앤트로픽의 전 연구원이 안전한 AI를 개발하기 위해 경쟁에서 앞서야 한다는 회사의 전략이 오히려 업계 전체의 개발 경쟁을 가속했다고 비판했다.",
-      "source": "AI타임스",
-      "date": "2026-12-03",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=218078",
-      "until": "2026-12-06T17:45:00+09:00"
+      "title": "대우건설, 측량부터 안전관리까지…AI 기반 혁신기술 선보여",
+      "summary": "대우건설은 지난달 말 경기도 고양시 킨텍스에서 열린 '2026 스마트건설·안전·AI EXPO'에 참가해 협력사...",
+      "source": "연합뉴스",
+      "date": "2026-12-04",
+      "link": "https://www.yna.co.kr/view/AKR20261204056200003",
+      "until": "2026-12-07T10:10:07+09:00"
     },
     {
       "id": "6076734efa",
