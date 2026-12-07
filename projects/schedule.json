@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T12:37:53+09:00",
+  "updatedAt": "2026-12-07T12:42:44+09:00",
   "events": [
     {
       "name": "기말고사",
@@ -55,6 +55,27 @@
       "start": "2027-02-05",
       "end": "2027-02-05",
       "grades": "3학년",
+      "holiday": false
+    },
+    {
+      "name": "겨울방학",
+      "start": "2027-02-08",
+      "end": "2027-02-10",
+      "grades": "",
+      "holiday": true
+    },
+    {
+      "name": "설날",
+      "start": "2027-02-08",
+      "end": "2027-02-08",
+      "grades": "",
+      "holiday": false
+    },
+    {
+      "name": "대체공휴일",
+      "start": "2027-02-09",
+      "end": "2027-02-09",
+      "grades": "",
       "holiday": false
     }
   ]
