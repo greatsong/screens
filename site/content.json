@@ -1,6 +1,6 @@
 {
-  "version": 148,
-  "publishedAt": "2026-12-08T16:53:24+09:00",
+  "version": 149,
+  "publishedAt": "2026-12-08T22:58:10+09:00",
   "appVersion": "0.9.16",
   "mode": "normal",
   "notice": "",
@@ -173,14 +173,14 @@
   },
   "news": [
     {
-      "id": "5a5e2a2332",
+      "id": "617a72349b",
       "cat": "tech",
-      "title": "텐센트, AI로 수학 난제 65개 해결…중국 오픈웨이트 모델의 약진",
-      "summary": "텐센트가 오픈웨이트 AI 모델과 수학 연구 에이전트를 활용해 미해결 수학 문제 65개를 해결했다고 발표했다.",
+      "title": "구글, '제미나이 4' 고성능 모델 API 가격 두 배로 인상",
+      "summary": "구글이 고성능 AI 모델 '제미나이 4 카본'과 '제미나이 4 아르곤'의 출시 기념 할인 혜택을 종료하며 API 이용 가격을 두 배로 인상했다.",
       "source": "AI타임스",
-      "date": "2026-12-07",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=218171",
-      "until": "2026-12-10T13:47:00+09:00"
+      "date": "2026-12-08",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218203",
+      "until": "2026-12-11T12:06:00+09:00"
     },
     {
       "id": "68810c89df",
@@ -203,14 +203,14 @@
       "until": "2026-12-11T13:48:00+09:00"
     },
     {
-      "id": "5f728f72e3",
+      "id": "0839ae7278",
       "cat": "science",
-      "title": "KT·엔비디아, 'AI 기반 6G' 공동 연구…피지컬 AI 네트워크 선점 나서",
-      "summary": "KT는 엔비디아와 손잡고 피지컬 AI 시대에 대비한 'AI 기반 6G 핵심 기술' 연구개발에 나선다고 8일 밝혔다.",
+      "title": "AI 연구 자동화 아직 역부족...최고 모델도 전문가 기준 달성률 3.4%",
+      "summary": "AI가 스스로 새로운 AI 모델을 개발하고 성능을 개선하는 능력이 주목받고 있지만, 전문가 수준의 연구개발을 자동화하기에는 여전히 역부족이라는 연구 결과가 나…",
       "source": "AI타임스",
       "date": "2026-12-08",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=218230",
-      "until": "2026-12-11T16:27:00+09:00"
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218212",
+      "until": "2026-12-11T17:22:00+09:00"
     }
   ],
   "promoSound": true,
