@@ -1,11 +1,11 @@
 {
   "id": "commit-galaxy",
   "target": "wide",
-  "checkedAt": "2026-12-08T16:52:50+09:00",
+  "checkedAt": "2026-12-09T16:13:28+09:00",
   "url": "https://greatsong.github.io/commit-galaxy/",
   "finalUrl": "https://greatsong.github.io/commit-galaxy/",
   "http": 200,
-  "responseMs": 82,
+  "responseMs": 309,
   "fingerprint": "1c44702b74bb3548",
   "frame": {
     "allowed": true,
@@ -16,7 +16,7 @@
       "ok": true,
       "image": "wide.jpg",
       "title": "2026 커밋 은하",
-      "loadMs": 3201,
+      "loadMs": 3071,
       "errors": [],
       "stats": {
         "text": 8953,
