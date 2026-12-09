@@ -1,6 +1,6 @@
 {
-  "version": 151,
-  "publishedAt": "2026-12-09T16:14:04+09:00",
+  "version": 152,
+  "publishedAt": "2026-12-10T00:58:31+09:00",
   "appVersion": "0.9.16",
   "mode": "normal",
   "notice": "",
@@ -173,34 +173,34 @@
   },
   "news": [
     {
-      "id": "617a72349b",
+      "id": "2f2480ecee",
       "cat": "tech",
-      "title": "구글, '제미나이 4' 고성능 모델 API 가격 두 배로 인상",
-      "summary": "구글이 고성능 AI 모델 '제미나이 4 카본'과 '제미나이 4 아르곤'의 출시 기념 할인 혜택을 종료하며 API 이용 가격을 두 배로 인상했다.",
+      "title": "구글 '올해의 검색어' 1위 제미나이…AI·반도체·월드컵 강세",
+      "summary": "올해 국내 구글 이용자들의 가장 큰 관심으로 찾은 검색어는 AI 서비스 '제미나이'였다.",
       "source": "AI타임스",
-      "date": "2026-12-08",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=218203",
-      "until": "2026-12-11T12:06:00+09:00"
+      "date": "2026-12-09",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218255",
+      "until": "2026-12-12T15:10:00+09:00"
     },
     {
-      "id": "7f84a59889",
+      "id": "72c6fa61a8",
       "cat": "society",
-      "title": "장애대학생 시험 중 AI 보조기기 어디까지 허용?…평가 편의지원 기준 마련",
-      "summary": "한국대학교육협의회 장애인고등교육지원센터가 개발·배포한 ‘장애대학생 교수·학습 편의지원 매뉴얼’. 대교협 제공장애대학생이 시험 중 인공지능 기능이 탑재된 보조공…",
-      "source": "경향신문",
+      "title": "캘리포니아, AI 자기개선 '속도 제한' 법안 발의...아모데이도 긍정 평가",
+      "summary": "미국 캘리포니아주가 AI의 재귀적 자기개선 속도를 제한하는 법안을 내놨다.",
+      "source": "AI타임스",
       "date": "2026-12-09",
-      "link": "https://www.khan.co.kr/article/202612091200031/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-      "until": "2026-12-12T12:00:00+09:00"
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218248",
+      "until": "2026-12-12T12:32:00+09:00"
     },
     {
-      "id": "6d850ae93d",
+      "id": "d6ea54bc5f",
       "cat": "economy",
-      "title": "로봇이 위험지역 순찰하고 협소공간 용접…삼성전자, 피지컬AI 서비스 실증",
-      "summary": "삼성전자가 국내 이동통신사와 함께 산업 현장에서 피지컬 AI 서비스를 실증했다.",
+      "title": "대한항공-현대로템-HD현대중-NC AI 손잡고… 육해공 무인전력 통합 AI플랫폼 개발 협력",
+      "summary": "대한항공과 현대로템, HD현대중공업, NC AI가 육해공 무인전력을 통합 운용하는 인공지능 플랫폼 개발 협력에 나선다.",
       "source": "동아일보",
-      "date": "2026-12-09",
-      "link": "https://www.donga.com/news/Economy/article/all/20261209/135168480/1",
-      "until": "2026-12-12T15:37:00+09:00"
+      "date": "2026-12-10",
+      "link": "https://www.donga.com/news/Economy/article/all/20261209/135172163/2",
+      "until": "2026-12-13T00:30:00+09:00"
     },
     {
       "id": "438e59cdbb",
