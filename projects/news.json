@@ -1,25 +1,25 @@
 {
-  "updatedAt": "2026-12-10T06:29:09+09:00",
+  "updatedAt": "2026-12-10T19:36:33+09:00",
   "items": [
     {
-      "id": "2f2480ecee",
+      "id": "f8681887ad",
       "cat": "tech",
-      "title": "구글 '올해의 검색어' 1위 제미나이…AI·반도체·월드컵 강세",
-      "summary": "올해 국내 구글 이용자들의 가장 큰 관심으로 찾은 검색어는 AI 서비스 '제미나이'였다.",
-      "source": "AI타임스",
-      "date": "2026-12-09",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=218255",
-      "until": "2026-12-12T15:10:00+09:00"
+      "title": "AI에 사이버전 경험 심는다…네이버클라우드, 軍과 보안 특화 모델 개발",
+      "summary": "네이버클라우드가 만드는 사이버보안 특화 인공지능 파운데이션 모델 ‘HCX-Cyber’의 고도화 작업에 군 사이버작전 전문가들이 직접 합류한다.",
+      "source": "동아일보",
+      "date": "2026-12-10",
+      "link": "https://www.donga.com/news/Economy/article/all/20261210/135179462/1",
+      "until": "2026-12-13T18:00:15+09:00"
     },
     {
-      "id": "72c6fa61a8",
+      "id": "35c0dd575d",
       "cat": "society",
-      "title": "캘리포니아, AI 자기개선 '속도 제한' 법안 발의...아모데이도 긍정 평가",
-      "summary": "미국 캘리포니아주가 AI의 재귀적 자기개선 속도를 제한하는 법안을 내놨다.",
+      "title": "오픈AI, 기기 펌웨어 보안 취약점 탐지 서비스 출시 추진",
+      "summary": "오픈AI가 전자기기 펌웨어의 보안 취약점을 찾아내는 기업용 서비스를 준비하고 있다.",
       "source": "AI타임스",
-      "date": "2026-12-09",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=218248",
-      "until": "2026-12-12T12:32:00+09:00"
+      "date": "2026-12-10",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218313",
+      "until": "2026-12-13T16:58:00+09:00"
     },
     {
       "id": "be28c30f00",
@@ -32,14 +32,14 @@
       "until": "2026-12-13T05:22:37+09:00"
     },
     {
-      "id": "438e59cdbb",
+      "id": "8eb36e7a7d",
       "cat": "science",
-      "title": "AI 성능 높아질수록 감시는 어려워져…오픈AI, 'AI 신경과학'에 집중",
-      "summary": "AI가 사고 과정을 텍스트로 드러내지 않고 내부적으로 추론하는 능력이 향상되면서 위험 행동을 감시하기 어려워지고 있다.",
-      "source": "AI타임스",
-      "date": "2026-12-09",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=218238",
-      "until": "2026-12-12T11:55:00+09:00"
+      "title": "암 환자 다학제 진료도 AI가 한다…치료전략 예측 정확도 79.5%",
+      "summary": "여러 인공지능 에이전트가 마치 다학제 진료를 하는 의료진처럼 각각 정보를 분석하고 협력해 암 환자 치료...",
+      "source": "연합뉴스",
+      "date": "2026-12-10",
+      "link": "https://www.yna.co.kr/view/AKR20261210068700530",
+      "until": "2026-12-13T10:24:56+09:00"
     }
   ]
 }
