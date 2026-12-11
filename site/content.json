@@ -1,6 +1,6 @@
 {
-  "version": 157,
-  "publishedAt": "2026-12-11T08:17:22+09:00",
+  "version": 158,
+  "publishedAt": "2026-12-11T20:41:08+09:00",
   "appVersion": "0.9.16",
   "mode": "normal",
   "notice": "",
@@ -173,44 +173,44 @@
   },
   "news": [
     {
-      "id": "a800bc9d4d",
+      "id": "0066532cb4",
       "cat": "tech",
-      "title": "챗GPT, 미국 아이폰 앱 2년 연속 1위...제미나이 10위서 2위로",
-      "summary": "오픈AI의 '챗GPT'가 올해 미국 애플 앱스토어에서 가장 많이 다운로드된 무료 아이폰 앱에 올랐다.",
+      "title": "\"GPU 장애, AI한테 맡겨도 될까\"...베슬AI, 장애대응 벤치마크 공개",
+      "summary": "베슬AI는 AI 에이전트의 GPU 클러스터 장애대응 능력을 평가하는 벤치마크 'GC-벤치'를 공개했다고 11일 밝혔다.",
       "source": "AI타임스",
-      "date": "2026-12-10",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=218308",
-      "until": "2026-12-13T16:26:00+09:00"
-    },
-    {
-      "id": "35c0dd575d",
-      "cat": "society",
-      "title": "오픈AI, 기기 펌웨어 보안 취약점 탐지 서비스 출시 추진",
-      "summary": "오픈AI가 전자기기 펌웨어의 보안 취약점을 찾아내는 기업용 서비스를 준비하고 있다.",
-      "source": "AI타임스",
-      "date": "2026-12-10",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=218313",
-      "until": "2026-12-13T16:58:00+09:00"
-    },
-    {
-      "id": "a9b5608306",
-      "cat": "economy",
-      "title": "중국, 내년 경제정책 최우선 과제는 고용…“AI가 일자리에 미치는 영향 평가”",
-      "summary": "중앙경제공작회의 9~10일 개최회의 결정문에 ‘취업’ 12번 언급금리 인하 예고, 확장재정 물음표시진핑 중국 국가주석이 10일 베이징에서 열린 중앙경제공작회의…",
-      "source": "경향신문",
       "date": "2026-12-11",
-      "link": "https://www.khan.co.kr/article/202612110643001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-      "until": "2026-12-14T06:43:00+09:00"
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218334",
+      "until": "2026-12-14T14:44:00+09:00"
     },
     {
-      "id": "8eb36e7a7d",
-      "cat": "science",
-      "title": "암 환자 다학제 진료도 AI가 한다…치료전략 예측 정확도 79.5%",
-      "summary": "여러 인공지능 에이전트가 마치 다학제 진료를 하는 의료진처럼 각각 정보를 분석하고 협력해 암 환자 치료...",
+      "id": "d3508ad6eb",
+      "cat": "society",
+      "title": "\"버넘, 'AI 연구소에 외부 안전평가자 배치' 트럼프 설득 나서\"",
+      "summary": "김지연 특파원 = 앤디 버넘 영국 총리가 인공지능의 안전한 개발을 위해 AI 연구소 내부에 외부 안전 평가자를 배치하도...",
       "source": "연합뉴스",
-      "date": "2026-12-10",
-      "link": "https://www.yna.co.kr/view/AKR20261210068700530",
-      "until": "2026-12-13T10:24:56+09:00"
+      "date": "2026-12-11",
+      "link": "https://www.yna.co.kr/view/AKR20261211169300085",
+      "until": "2026-12-14T18:59:08+09:00"
+    },
+    {
+      "id": "1af7d11b2d",
+      "cat": "economy",
+      "title": "영국·파키스탄, 이슬라마바드서 첫 정치대화…\"중요 이정표\"",
+      "summary": "파키스탄과 영국이 첫 정치대화를 열고 이를 연례화하기로 하는 등 협력 강화에 나섰다.",
+      "source": "연합뉴스",
+      "date": "2026-12-11",
+      "link": "https://www.yna.co.kr/view/AKR20261211102900009",
+      "until": "2026-12-14T14:46:22+09:00"
+    },
+    {
+      "id": "2f87117da9",
+      "cat": "science",
+      "title": "연세대·하버드대, 암 치료전략 지원 AI 개발…간암 치료전략 예측 정확도 79.5%",
+      "summary": "여러 AI 에이전트가 환자의 의료정보를 나눠 분석하고 협력해 암 환자의 치료방침 결정을 지원하는 기술이 개발됐다.",
+      "source": "AI타임스",
+      "date": "2026-12-11",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218325",
+      "until": "2026-12-14T13:28:00+09:00"
     }
   ],
   "promoSound": true,
