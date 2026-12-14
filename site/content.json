@@ -1,6 +1,6 @@
 {
-  "version": 164,
-  "publishedAt": "2026-12-14T19:15:12+09:00",
+  "version": 165,
+  "publishedAt": "2026-12-15T03:35:09+09:00",
   "appVersion": "0.9.16",
   "mode": "normal",
   "notice": "",
@@ -217,7 +217,7 @@
   "schedule": [
     {
       "name": "기말고사",
-      "start": "2026-12-14",
+      "start": "2026-12-15",
       "end": "2026-12-17",
       "grades": "1·2학년",
       "holiday": false
