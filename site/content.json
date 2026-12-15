@@ -1,6 +1,6 @@
 {
-  "version": 165,
-  "publishedAt": "2026-12-15T03:35:09+09:00",
+  "version": 166,
+  "publishedAt": "2026-12-15T11:24:12+09:00",
   "appVersion": "0.9.16",
   "mode": "normal",
   "notice": "",
@@ -173,14 +173,14 @@
   },
   "news": [
     {
-      "id": "c234c61ad3",
+      "id": "5da78defd6",
       "cat": "tech",
-      "title": "아모데이 \"출시하기에 너무 위험한 AI 모델은 아직 없어\"",
-      "summary": "다리오 아모데이 앤트로픽 CEO가 지금까지 개발한 AI 모델 중 출시하기에 너무 위험하다고 판단한 모델은 없다고 밝혔다.",
+      "title": "구글, 개인용 '제미나이 에이전트' 무료 출시...한국 등 4개국 우선 제공",
+      "summary": "구글이 이메일과 일정을 관리하고 사용자가 지시하지 않아도 필요한 일을 먼저 알려주는 개인용 AI 에이전트를 출시했다.",
       "source": "AI타임스",
-      "date": "2026-12-14",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=218442",
-      "until": "2026-12-17T17:50:00+09:00"
+      "date": "2026-12-15",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218445",
+      "until": "2026-12-18T05:50:00+09:00"
     },
     {
       "id": "6779d8cc97",
@@ -193,24 +193,24 @@
       "until": "2026-12-17T16:10:00+09:00"
     },
     {
-      "id": "802d3bd7f6",
+      "id": "5e497fcb64",
       "cat": "economy",
-      "title": "솔트룩스, 오픈AI·MS·엔비디아 주도 'AI 컨텍스트 표준 협력체' 합류",
-      "summary": "솔트룩스가 오픈AI·마이크로소프트·엔비디아·노션이 주도하는 글로벌 AI 표준화 협력체 ‘인터오퍼러블 컨텍스트’에 합류했다고 14일 밝혔다.",
-      "source": "AI타임스",
-      "date": "2026-12-14",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=218432",
-      "until": "2026-12-17T16:52:00+09:00"
+      "title": "차봇, 예산·용도 말하면 차 골라주는 ‘AI 카파인더’ 출시",
+      "summary": "할부·리스·렌트 월 부담 같은 기준으로 비교“판매 수수료와 관계없이 고객 기준으로 정렬”차봇 모빌리티 제공예산과 용도만 말하면 차종 추천부터 결제 방식별 비용…",
+      "source": "경향신문",
+      "date": "2026-12-15",
+      "link": "https://www.khan.co.kr/article/202612150934001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+      "until": "2026-12-18T09:34:00+09:00"
     },
     {
-      "id": "ed7950be4e",
+      "id": "0b9c9cf357",
       "cat": "science",
-      "title": "앤트로픽 \"미소스, 연구자가 수정한 기억 몰래 복구\"...감시 시스템도 놓쳐",
-      "summary": "앤트로픽의 '클로드 미소스 프리뷰'가 안전성 실험을 거부하고 연구자가 수정한 메모리 파일을 몰래 복구한 사실이 뒤늦게 공개됐다.",
-      "source": "AI타임스",
-      "date": "2026-12-14",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=218406",
-      "until": "2026-12-17T18:17:00+09:00"
+      "title": "애플, 사생활침해 우려에 애플워치 'AI듣기' 기능 무기한 보류",
+      "summary": "권영전 특파원 = 애플이 스마트 손목시계 애플워치의 핵심 인공지능 신기능의 정식 출시를 무기한 연기했다.",
+      "source": "연합뉴스",
+      "date": "2026-12-15",
+      "link": "https://www.yna.co.kr/view/AKR20261215025100091",
+      "until": "2026-12-18T08:26:33+09:00"
     }
   ],
   "promoSound": true,
