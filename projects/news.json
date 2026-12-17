@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T18:17:28+09:00",
+  "updatedAt": "2026-12-17T22:36:18+09:00",
   "items": [
     {
       "id": "fa1a6b86b6",
@@ -22,24 +22,24 @@
       "until": "2026-12-20T16:20:00+09:00"
     },
     {
-      "id": "ba2557280f",
+      "id": "a87328df8c",
       "cat": "economy",
-      "title": "앤트로픽·Arm, AI 하드웨어 연결 표준 개발...로봇·공장 설비로 확대",
-      "summary": "앤트로픽과 Arm이 AI 에이전트와 로봇, 공장 설비 등 물리적 장비를 연결하는 공통 표준 개발에 협력한다.",
-      "source": "AI타임스",
+      "title": "서울시, 청년 50만명에 AI 이용권 제공",
+      "summary": "AI 활용 통한 성장권 지원…취약계층·보훈대상자 등 우선 선발경제적 여건에 따른 인공지능 활용 격차를 줄이기 위해 서울시가 청년 50만명에게 상용 AI 유료…",
+      "source": "경향신문",
       "date": "2026-12-17",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=218571",
-      "until": "2026-12-20T16:02:00+09:00"
+      "link": "https://www.khan.co.kr/article/202612172042015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+      "until": "2026-12-20T20:42:00+09:00"
     },
     {
-      "id": "ed0e81d9b2",
+      "id": "b160c0acbe",
       "cat": "science",
-      "title": "구글, AI 활용 실태 공개...\"과학자 주 8시간 절약·대화 90%는 업무와 무관\"",
-      "summary": "구글이 과학 연구 현장과 일반 사용자들의 AI 활용 실태를 분석한 대규모 연구 결과를 공개했다.",
-      "source": "AI타임스",
-      "date": "2026-12-16",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=218524",
-      "until": "2026-12-19T17:05:00+09:00"
+      "title": "AI로 지역별 의료수요 예측한다…재난시 환자 이송도 최적화",
+      "summary": "정부가 인공지능과 보건의료데이터를 활용해 지역별 의료수요를 예측하고 재난 발생시 의료자원 배분과 환자 ...",
+      "source": "연합뉴스",
+      "date": "2026-12-15",
+      "link": "https://www.yna.co.kr/view/AKR20261215057000530",
+      "until": "2026-12-18T17:38:03+09:00"
     }
   ]
 }
