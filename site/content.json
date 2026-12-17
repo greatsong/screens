@@ -1,6 +1,6 @@
 {
-  "version": 174,
-  "publishedAt": "2026-12-17T11:40:13+09:00",
+  "version": 175,
+  "publishedAt": "2026-12-17T18:18:53+09:00",
   "appVersion": "0.9.16",
   "mode": "normal",
   "notice": "",
@@ -183,24 +183,24 @@
       "until": "2026-12-20T10:27:58+09:00"
     },
     {
-      "id": "65a1fc14dc",
+      "id": "a3fecddc49",
       "cat": "society",
-      "title": "KT, AI 안전성 평가 대상에 에이전틱·피지컬 AI 추가",
-      "summary": "KT[030200]는 올해 인공지능 안전성 평가 대상을 자율적으로 판단하고 행동하는 에이전틱 AI와 물...",
-      "source": "연합뉴스",
+      "title": "미 하원 민주당, 'AI 권리장전' 공개...안전성 검사 의무화·토큰 수수료 부과",
+      "summary": "내년 1월 미국 하원 다수당이 되는 민주당이 AI 규제의 기본 방향을 담은 'AI 권리장전'을 공개했다.",
+      "source": "AI타임스",
       "date": "2026-12-17",
-      "link": "https://www.yna.co.kr/view/AKR20261217039500017",
-      "until": "2026-12-20T09:32:49+09:00"
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218580",
+      "until": "2026-12-20T16:20:00+09:00"
     },
     {
-      "id": "27155dfc7b",
+      "id": "ba2557280f",
       "cat": "economy",
-      "title": "코오롱베니트, SAS AI 분석 플랫폼 앞세워 산업별 AI 시장 공략",
-      "summary": "코오롱베니트가 SAS의 인공지능 분석 플랫폼을 앞세워 산업별 AI 시장 공략에 속도를 낸다.",
-      "source": "ZDNet Korea",
+      "title": "앤트로픽·Arm, AI 하드웨어 연결 표준 개발...로봇·공장 설비로 확대",
+      "summary": "앤트로픽과 Arm이 AI 에이전트와 로봇, 공장 설비 등 물리적 장비를 연결하는 공통 표준 개발에 협력한다.",
+      "source": "AI타임스",
       "date": "2026-12-17",
-      "link": "https://zdnet.co.kr/view/?no=20261217105242",
-      "until": "2026-12-20T10:52:59+09:00"
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218571",
+      "until": "2026-12-20T16:02:00+09:00"
     },
     {
       "id": "ed0e81d9b2",
