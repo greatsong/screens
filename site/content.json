@@ -1,6 +1,6 @@
 {
-  "version": 178,
-  "publishedAt": "2026-12-18T10:38:44+09:00",
+  "version": 179,
+  "publishedAt": "2026-12-18T18:11:22+09:00",
   "appVersion": "0.9.16",
   "mode": "normal",
   "notice": "",
@@ -193,24 +193,24 @@
       "until": "2026-12-20T16:20:00+09:00"
     },
     {
-      "id": "ba2557280f",
+      "id": "f13e304bd8",
       "cat": "economy",
-      "title": "앤트로픽·Arm, AI 하드웨어 연결 표준 개발...로봇·공장 설비로 확대",
-      "summary": "앤트로픽과 Arm이 AI 에이전트와 로봇, 공장 설비 등 물리적 장비를 연결하는 공통 표준 개발에 협력한다.",
+      "title": "대출·채용에 AI 쓰면 알려야…'AI기본법' 제도 개선안 공개",
+      "summary": "#. 은행에 대출을 신청한 직장인 K씨는 심사에 AI가 쓰인다는 사실을 안내받는다.",
       "source": "AI타임스",
-      "date": "2026-12-17",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=218571",
-      "until": "2026-12-20T16:02:00+09:00"
+      "date": "2026-12-18",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218615",
+      "until": "2026-12-21T15:21:00+09:00"
     },
     {
-      "id": "b160c0acbe",
+      "id": "e048ec4432",
       "cat": "science",
-      "title": "AI로 지역별 의료수요 예측한다…재난시 환자 이송도 최적화",
-      "summary": "정부가 인공지능과 보건의료데이터를 활용해 지역별 의료수요를 예측하고 재난 발생시 의료자원 배분과 환자 ...",
-      "source": "연합뉴스",
-      "date": "2026-12-15",
-      "link": "https://www.yna.co.kr/view/AKR20261215057000530",
-      "until": "2026-12-18T17:38:03+09:00"
+      "title": "녹음 진료 분석해 기록 초안 자동 생성…액티메디·명지병원, AI 의료 협력",
+      "summary": "액티메디가 한양대학교 교육협력 명지병원과 인공지능 기반 진료 자동화·임상데이터 활용·환자 기능 회복 지원을 위한 업무협약을 체결했다.",
+      "source": "ZDNet Korea",
+      "date": "2026-12-18",
+      "link": "https://zdnet.co.kr/view/?no=20261218140225",
+      "until": "2026-12-21T14:02:25+09:00"
     }
   ],
   "promoSound": true,
