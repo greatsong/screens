@@ -1,6 +1,6 @@
 {
-  "version": 179,
-  "publishedAt": "2026-12-18T18:11:22+09:00",
+  "version": 180,
+  "publishedAt": "2026-12-18T22:09:49+09:00",
   "appVersion": "0.9.16",
   "mode": "normal",
   "notice": "",
@@ -203,14 +203,14 @@
       "until": "2026-12-21T15:21:00+09:00"
     },
     {
-      "id": "e048ec4432",
+      "id": "f00033e3ba",
       "cat": "science",
-      "title": "녹음 진료 분석해 기록 초안 자동 생성…액티메디·명지병원, AI 의료 협력",
-      "summary": "액티메디가 한양대학교 교육협력 명지병원과 인공지능 기반 진료 자동화·임상데이터 활용·환자 기능 회복 지원을 위한 업무협약을 체결했다.",
-      "source": "ZDNet Korea",
+      "title": "브린, 구글 AI 'RSI' 중심으로 개편...핵심 연구진 잇따라 이탈",
+      "summary": "세르게이 브린 구글 공동 창립자가 AI 개발을 사실상 진두지휘하며, 연구 조직을 '제미나이'와 재귀적 자기개선 중심으로 재편한 것으로 알려졌다.",
+      "source": "AI타임스",
       "date": "2026-12-18",
-      "link": "https://zdnet.co.kr/view/?no=20261218140225",
-      "until": "2026-12-21T14:02:25+09:00"
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218606",
+      "until": "2026-12-21T13:17:00+09:00"
     }
   ],
   "promoSound": true,
