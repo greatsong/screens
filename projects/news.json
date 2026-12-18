@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-17T22:36:18+09:00",
+  "updatedAt": "2026-12-18T10:37:40+09:00",
   "items": [
     {
-      "id": "fa1a6b86b6",
+      "id": "b6a0a2b80e",
       "cat": "tech",
-      "title": "구글, 최고수준 보안AI 제미나이 티타늄 출시…GPT·클로드 제쳐",
-      "summary": "권영전 특파원 = 인공지능을 이용한 사이버 공격이 급증하는 가운데 구글이 최고 수준의 방어 성능을 제공하는 보안...",
-      "source": "연합뉴스",
+      "title": "구글, 판단 전용 AI '제미나이 디시전 2' 공개...성능 높이고 가격 유지",
+      "summary": "구글이 답변을 문장으로 생성하는 대신 정해진 질문에 대한 판단 결과를 확률이나 점수로 반환하는 AI 모델의 신제품을 공개했다.",
+      "source": "AI타임스",
       "date": "2026-12-17",
-      "link": "https://www.yna.co.kr/view/AKR20261217068100091",
-      "until": "2026-12-20T10:27:58+09:00"
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218570",
+      "until": "2026-12-20T15:57:00+09:00"
     },
     {
       "id": "a3fecddc49",
@@ -22,14 +22,14 @@
       "until": "2026-12-20T16:20:00+09:00"
     },
     {
-      "id": "a87328df8c",
+      "id": "ba2557280f",
       "cat": "economy",
-      "title": "서울시, 청년 50만명에 AI 이용권 제공",
-      "summary": "AI 활용 통한 성장권 지원…취약계층·보훈대상자 등 우선 선발경제적 여건에 따른 인공지능 활용 격차를 줄이기 위해 서울시가 청년 50만명에게 상용 AI 유료…",
-      "source": "경향신문",
+      "title": "앤트로픽·Arm, AI 하드웨어 연결 표준 개발...로봇·공장 설비로 확대",
+      "summary": "앤트로픽과 Arm이 AI 에이전트와 로봇, 공장 설비 등 물리적 장비를 연결하는 공통 표준 개발에 협력한다.",
+      "source": "AI타임스",
       "date": "2026-12-17",
-      "link": "https://www.khan.co.kr/article/202612172042015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-      "until": "2026-12-20T20:42:00+09:00"
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218571",
+      "until": "2026-12-20T16:02:00+09:00"
     },
     {
       "id": "b160c0acbe",
