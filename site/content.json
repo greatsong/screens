@@ -1,6 +1,6 @@
 {
-  "version": 182,
-  "publishedAt": "2026-12-19T12:30:01+09:00",
+  "version": 183,
+  "publishedAt": "2026-12-20T12:11:38+09:00",
   "appVersion": "0.9.16",
   "mode": "normal",
   "notice": "",
@@ -173,24 +173,24 @@
   },
   "news": [
     {
-      "id": "844bb5b0cd",
+      "id": "c08ac82d61",
       "cat": "tech",
-      "title": "구글, '제미나이 헬륨' 출시...오퍼스 5.5와 동급 성능에 비용은 3분의 1",
-      "summary": "구글이 종합 지능 평가에서 앤트로픽의 '클로드 오퍼스 5.5'와 동점을 기록하면서도 작업 비용은 3분의 1에 불과한 중급 AI 모델을 출시했다.",
+      "title": "구글, AI 코딩 토큰 최대 50% 절감 기술 공개...클로드 코드·코덱스 지원",
+      "summary": "구글이 AI 코딩 에이전트의 토큰 사용량을 최대 50% 줄일 수 있는 오픈소스 기술을 공개했다.",
       "source": "AI타임스",
-      "date": "2026-12-19",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=218629",
-      "until": "2026-12-22T06:07:00+09:00"
+      "date": "2026-12-20",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218653",
+      "until": "2026-12-23T11:36:00+09:00"
     },
     {
-      "id": "5609fc29c5",
+      "id": "b91ebff396",
       "cat": "society",
-      "title": "구글서도 AI 안전 문제로 잇단 사임...\"AI판 체르노빌\" 경고",
-      "summary": "구글 딥마인드의 핵심 연구원이 AI 개발 속도를 늦추는 데 전념하겠다며 사임했다.",
+      "title": "오픈AI·앤트로픽 전 연구원들 \"안전성 검증은 모델 출시를 위한 절차에 불과\"",
+      "summary": "오픈AI와 앤트로픽이 AI 개발 경쟁에서 뒤처지지 않기 위해 자체 안전 기준을 완화하고 검증 결과를 긍정적으로 포장하도록 요구했다는 내부 증언이 나왔다.",
       "source": "AI타임스",
       "date": "2026-12-19",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=218635",
-      "until": "2026-12-22T11:26:00+09:00"
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218648",
+      "until": "2026-12-22T19:20:00+09:00"
     },
     {
       "id": "f13e304bd8",
@@ -203,14 +203,14 @@
       "until": "2026-12-21T15:21:00+09:00"
     },
     {
-      "id": "7d05405ddd",
+      "id": "57eaf16f71",
       "cat": "science",
-      "title": "구글 핵심연구원 사임…\"'AI체르노빌' 재앙 전 개발속도 줄여야\"",
-      "summary": "권영전 특파원 = 구글의 인공지능 연구조직인 딥마인드의 핵심 연구원이 AI발 재앙을 경고하며 사임했다.",
+      "title": "학계에 '죽은 인터넷' 그림자…\"AI논문 잡으려 구술발표 요구\"",
+      "summary": "\"봇이 쓴 논문을 봇이 심사하는 종말적 시나리오를 막으려면 더 강도 높은 조치가 필요할 수도 있습니다.",
       "source": "연합뉴스",
-      "date": "2026-12-19",
-      "link": "https://www.yna.co.kr/view/AKR20261219025200091",
-      "until": "2026-12-22T09:10:36+09:00"
+      "date": "2026-12-20",
+      "link": "https://www.yna.co.kr/view/AKR20261219039900004",
+      "until": "2026-12-23T07:00:02+09:00"
     }
   ],
   "promoSound": true,
