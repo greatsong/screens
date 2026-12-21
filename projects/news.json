@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T10:27:08+09:00",
+  "updatedAt": "2026-12-21T19:06:21+09:00",
   "items": [
     {
       "id": "c08ac82d61",
@@ -12,34 +12,34 @@
       "until": "2026-12-23T11:36:00+09:00"
     },
     {
-      "id": "b91ebff396",
+      "id": "6a98653da7",
       "cat": "society",
-      "title": "오픈AI·앤트로픽 전 연구원들 \"안전성 검증은 모델 출시를 위한 절차에 불과\"",
-      "summary": "오픈AI와 앤트로픽이 AI 개발 경쟁에서 뒤처지지 않기 위해 자체 안전 기준을 완화하고 검증 결과를 긍정적으로 포장하도록 요구했다는 내부 증언이 나왔다.",
+      "title": "오픈AI, 연구·안전 조직 통합 5개월 만에 철회...기술 기밀·안전 검증 놓고 갈등",
+      "summary": "오픈AI가 모델 개발 초기부터 안전 연구진을 참여시키기 위해 통합했던 연구·안전 조직을 5개월 만에 다시 분리했다.",
       "source": "AI타임스",
-      "date": "2026-12-19",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=218648",
-      "until": "2026-12-22T19:20:00+09:00"
+      "date": "2026-12-20",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218663",
+      "until": "2026-12-23T18:40:00+09:00"
     },
     {
-      "id": "45e2ab121a",
+      "id": "ee3f6eafeb",
       "cat": "economy",
-      "title": "中주도 AI협력기구 가동…\"공급망 통제 반대·AI 안전장치 구축\"",
-      "summary": "정성조 특파원 = 중국이 인공지능 글로벌 거버넌스를 주도할 목적으로 창설한 세계인공지능협력기구가 본격적인...",
-      "source": "연합뉴스",
-      "date": "2026-12-20",
-      "link": "https://www.yna.co.kr/view/AKR20261220031200083",
-      "until": "2026-12-23T14:03:56+09:00"
+      "title": "위존, 한화토탈에너지스와 산업안전 AI 실증…바이브 코딩 통한 자체 개발 지원",
+      "summary": "위존은 한화토탈에너지스와 공동으로 추진한 작업위험성평가 AI 검토 서비스의 개념검증을 완료했다고 21일 밝혔다.",
+      "source": "AI타임스",
+      "date": "2026-12-21",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218686",
+      "until": "2026-12-24T11:35:00+09:00"
     },
     {
-      "id": "57eaf16f71",
+      "id": "4fdef7797a",
       "cat": "science",
-      "title": "학계에 '죽은 인터넷' 그림자…\"AI논문 잡으려 구술발표 요구\"",
-      "summary": "\"봇이 쓴 논문을 봇이 심사하는 종말적 시나리오를 막으려면 더 강도 높은 조치가 필요할 수도 있습니다.",
-      "source": "연합뉴스",
-      "date": "2026-12-20",
-      "link": "https://www.yna.co.kr/view/AKR20261219039900004",
-      "until": "2026-12-23T07:00:02+09:00"
+      "title": "애피어, ICLR 2027 논문 3편 채택…\"AI 모델 병합·검증 효율 높인다\"",
+      "summary": "애피어 AI 연구팀의 논문 3편이 국제표현학습학회(ICLR, International Conference on Learning Representations)…",
+      "source": "ZDNet Korea",
+      "date": "2026-12-21",
+      "link": "https://zdnet.co.kr/view/?no=20261221163818",
+      "until": "2026-12-24T16:38:18+09:00"
     }
   ]
 }
