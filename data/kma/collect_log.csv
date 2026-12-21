@@ -23,3 +23,6 @@ logged_at,kind,base_at,note
 2026-12-21T03:35,observed,2026-12-21T01:00,연결 실패 URLError
 2026-12-21T03:35,observed,2026-12-21T02:00,연결 실패 URLError
 2026-12-21T03:35,observed,2026-12-21T03:00,연결 실패 URLError
+2026-12-21T18:08,forecast,2026-12-21T11:00,연결 실패 URLError
+2026-12-21T18:08,forecast,2026-12-21T14:00,연결 실패 URLError
+2026-12-21T18:08,forecast,2026-12-21T17:00,연결 실패 URLError
