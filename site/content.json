@@ -1,6 +1,6 @@
 {
-  "version": 196,
-  "publishedAt": "2026-12-24T11:56:53+09:00",
+  "version": 197,
+  "publishedAt": "2026-12-24T18:52:59+09:00",
   "appVersion": "0.9.16",
   "mode": "normal",
   "notice": "",
@@ -173,24 +173,24 @@
   },
   "news": [
     {
-      "id": "0405b5b743",
+      "id": "949cb7a6a3",
       "cat": "tech",
-      "title": "미스트랄, 음성 모델 '복스트랄 3.1' 출시...성능 높이고 가격 유지",
-      "summary": "미스트랄 AI가 다국어 음성 인식 정확도와 음성 생성 품질을 높인 '복스트랄 3.1'을 출시했다.",
+      "title": "클로드 오퍼스 5.6, 수학 평가 문제 절반 거부...수학자들도 반발",
+      "summary": "앤트로픽의 최신 모델 '클로드 오퍼스 5.6'이 수학 벤치마크 문제의 절반에 답변을 거부한 것으로 나타났다.",
       "source": "AI타임스",
-      "date": "2026-12-22",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=218768",
-      "until": "2026-12-25T17:37:00+09:00"
+      "date": "2026-12-24",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218838",
+      "until": "2026-12-27T13:58:00+09:00"
     },
     {
-      "id": "c943500649",
+      "id": "4f7a089fc1",
       "cat": "society",
-      "title": "“AI로 일자리 사라지면 직무전환 교육은?” AI 녹서 국민 질문 1위",
-      "summary": "인공지능 시대 일자리의 미래를 두고 국민이 가장 많이 던진 질문은 ‘직무전환 교육을 어떻게 보장할 것인가’로 나타났다.",
-      "source": "경향신문",
+      "title": "AI 최고책임자 '기관장' 격상 가스안전공사, 가스안전 AI 성과 가시화",
+      "summary": "지난 9월 AI 최고책임자를 디지털혁신처장에서 기관장으로 격상한 가스안전공사의 가스안전 AI 성과가 가시화하고 있다.",
+      "source": "ZDNet Korea",
       "date": "2026-12-24",
-      "link": "https://www.khan.co.kr/article/202612241014001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-      "until": "2026-12-27T10:14:00+09:00"
+      "link": "https://zdnet.co.kr/view/?no=20261224153758",
+      "until": "2026-12-27T15:37:58+09:00"
     },
     {
       "id": "d1e5848fad",
@@ -203,14 +203,14 @@
       "until": "2026-12-27T10:20:22+09:00"
     },
     {
-      "id": "871c4b2876",
+      "id": "0444c0e6d8",
       "cat": "science",
-      "title": "미스트랄, 과학 연구 전담 조직 출범...삼성·ASML·CERN과 협력",
-      "summary": "프랑스의 미스트랄 AI가 과학 연구 전담 조직을 출범하고 오픈AI와 앤트로픽 등이 주도하는 AI 과학 연구 경쟁에 뛰어들었다.",
+      "title": "셀렉트스타, AI 가드레일 '과잉 차단' 개선...정책 판정 정확도 3배로",
+      "summary": "셀렉트스타는 자사 AI 가드레일 연구 논문이 글로벌 AI 학회인 'ICLR 2027' 메인 리서치 트랙에 채택됐다고 24일 밝혔다.",
       "source": "AI타임스",
-      "date": "2026-12-23",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=218820",
-      "until": "2026-12-26T17:21:00+09:00"
+      "date": "2026-12-24",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218840",
+      "until": "2026-12-27T14:53:00+09:00"
     }
   ],
   "promoSound": true,
