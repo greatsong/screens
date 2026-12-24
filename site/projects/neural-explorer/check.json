@@ -1,11 +1,11 @@
 {
   "id": "neural-explorer",
   "target": "both",
-  "checkedAt": "2026-12-23T11:56:47+09:00",
+  "checkedAt": "2026-12-24T11:56:28+09:00",
   "url": "https://neural-explorer.vercel.app/",
   "finalUrl": "https://neural-explorer.vercel.app/",
   "http": 200,
-  "responseMs": 158,
+  "responseMs": 127,
   "fingerprint": "dbe97b7d5e14a260",
   "frame": {
     "allowed": true,
@@ -13,19 +13,21 @@
   },
   "shots": {
     "wide": {
-      "ok": false,
-      "image": null,
-      "title": "",
-      "loadMs": 0,
-      "errors": [
-        "페이지를 열지 못했습니다: Page.goto: Timeout 30000ms exceeded."
-      ]
+      "ok": true,
+      "image": "wide.jpg",
+      "title": "Artificial Neural Net Explorer — 코드 없이 만져보며 배우는 신경망",
+      "loadMs": 2416,
+      "errors": [],
+      "stats": {
+        "text": 1803,
+        "visual": 2
+      }
     },
     "mobile": {
       "ok": true,
       "image": "mobile.jpg",
       "title": "Artificial Neural Net Explorer — 코드 없이 만져보며 배우는 신경망",
-      "loadMs": 2393,
+      "loadMs": 2413,
       "errors": [],
       "stats": {
         "text": 1759,
@@ -33,8 +35,6 @@
       }
     }
   },
-  "status": "fail",
-  "problems": [
-    "[큰 화면] 페이지를 열지 못했습니다: Page.goto: Timeout 30000ms exceeded."
-  ]
+  "status": "ok",
+  "problems": []
 }
