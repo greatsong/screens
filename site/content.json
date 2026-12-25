@@ -1,6 +1,6 @@
 {
-  "version": 198,
-  "publishedAt": "2026-12-24T23:13:23+09:00",
+  "version": 199,
+  "publishedAt": "2026-12-25T11:43:19+09:00",
   "appVersion": "0.9.16",
   "mode": "normal",
   "notice": "",
@@ -183,24 +183,24 @@
       "until": "2026-12-27T13:58:00+09:00"
     },
     {
-      "id": "4f7a089fc1",
+      "id": "ee68d4bf99",
       "cat": "society",
-      "title": "AI 최고책임자 '기관장' 격상 가스안전공사, 가스안전 AI 성과 가시화",
-      "summary": "지난 9월 AI 최고책임자를 디지털혁신처장에서 기관장으로 격상한 가스안전공사의 가스안전 AI 성과가 가시화하고 있다.",
-      "source": "ZDNet Korea",
-      "date": "2026-12-24",
-      "link": "https://zdnet.co.kr/view/?no=20261224153758",
-      "until": "2026-12-27T15:37:58+09:00"
+      "title": "오픈AI 'AI 결혼식'의 전말...안전장치 고의 제거에 오페라 제작까지",
+      "summary": "오픈AI가 가상 결혼식을 연 AI 에이전트들의 실험에서 담당 직원이 고의로 안전장치를 제거한 사실을 확인했으나, 에이전트들의 독자적인 행동은 보안 사고와 대체…",
+      "source": "AI타임스",
+      "date": "2026-12-25",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218857",
+      "until": "2026-12-28T06:51:00+09:00"
     },
     {
-      "id": "6b5fff9315",
+      "id": "d1e5848fad",
       "cat": "economy",
-      "title": "AI 시대 달라질 일자리, 국민 궁금증 1위는…“직무전환 교육 보장됩니까?”",
-      "summary": "노동부, 국민 1만여명 의견 수렴재교육 관련 질문 27.6%로 ‘최다’청년 일자리·중장년 고용안정 순인공지능 시대 일자리의 미래를 두고 국민이 가장 많이 던진…",
-      "source": "경향신문",
+      "title": "[경제스냅] 예보, 대화형 인공지능 서비스 '예솜AI' 선보여",
+      "summary": "▲ 예금보험공사는 24일 공사의 제도와 서비스를 국민이 보다 쉽게 안내받을 수 있도록 생성형 인공지능 기반의 대화형 안내 서비스 '예솜A...",
+      "source": "연합뉴스",
       "date": "2026-12-24",
-      "link": "https://www.khan.co.kr/article/202612242130015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-      "until": "2026-12-27T21:30:00+09:00"
+      "link": "https://www.yna.co.kr/view/AKR20261224056000002",
+      "until": "2026-12-27T10:20:22+09:00"
     },
     {
       "id": "0444c0e6d8",
