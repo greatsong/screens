@@ -1,7 +1,7 @@
 {
   "id": "neural-explorer",
   "target": "both",
-  "checkedAt": "2026-12-24T11:56:28+09:00",
+  "checkedAt": "2026-12-25T11:46:35+09:00",
   "url": "https://neural-explorer.vercel.app/",
   "finalUrl": "https://neural-explorer.vercel.app/",
   "http": 200,
@@ -16,7 +16,7 @@
       "ok": true,
       "image": "wide.jpg",
       "title": "Artificial Neural Net Explorer — 코드 없이 만져보며 배우는 신경망",
-      "loadMs": 2416,
+      "loadMs": 2302,
       "errors": [],
       "stats": {
         "text": 1803,
@@ -27,7 +27,7 @@
       "ok": true,
       "image": "mobile.jpg",
       "title": "Artificial Neural Net Explorer — 코드 없이 만져보며 배우는 신경망",
-      "loadMs": 2413,
+      "loadMs": 2423,
       "errors": [],
       "stats": {
         "text": 1759,
