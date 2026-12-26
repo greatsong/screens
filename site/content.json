@@ -1,6 +1,6 @@
 {
-  "version": 201,
-  "publishedAt": "2026-12-25T18:55:23+09:00",
+  "version": 202,
+  "publishedAt": "2026-12-26T13:08:44+09:00",
   "appVersion": "0.9.16",
   "mode": "normal",
   "notice": "",
@@ -215,13 +215,6 @@
   ],
   "promoSound": true,
   "schedule": [
-    {
-      "name": "성탄절",
-      "start": "2026-12-25",
-      "end": "2026-12-25",
-      "grades": "",
-      "holiday": false
-    },
     {
       "name": "방학식",
       "start": "2026-12-31",
