@@ -1,6 +1,6 @@
 {
-  "version": 206,
-  "publishedAt": "2026-12-28T19:53:09+09:00",
+  "version": 207,
+  "publishedAt": "2026-12-29T02:05:02+09:00",
   "appVersion": "0.9.16",
   "mode": "normal",
   "notice": "",
@@ -193,14 +193,14 @@
       "until": "2026-12-31T17:03:00+09:00"
     },
     {
-      "id": "6fe16cb5a3",
+      "id": "dfdb9028b8",
       "cat": "economy",
-      "title": "김상욱 울산시장 “소상공인 안전망 구축과 노동 중심 산업 인공지능 전환에 주력할 것”",
-      "summary": "김상욱 울산시장이 28일 울산시청 프레스센터에서 열린 신년 기자간담회에서 내년도 주요사업에 대해 설명하고 있다.",
-      "source": "경향신문",
+      "title": "\"AI에 일자리를 빼앗기다\"...일본 올해의 신조어 '규라레루'",
+      "summary": "AI에 일자리를 빼앗긴다는 뜻의 일본어 신조어 '규라레루'가 일본 올해의 신조어로 선정됐다.",
+      "source": "AI타임스",
       "date": "2026-12-28",
-      "link": "https://www.khan.co.kr/article/202612281640011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-      "until": "2026-12-31T16:40:00+09:00"
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218926",
+      "until": "2026-12-31T15:35:00+09:00"
     },
     {
       "id": "ec5092d0ab",
