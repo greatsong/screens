@@ -1,6 +1,6 @@
 {
-  "version": 205,
-  "publishedAt": "2026-12-28T11:24:44+09:00",
+  "version": 206,
+  "publishedAt": "2026-12-28T19:53:09+09:00",
   "appVersion": "0.9.16",
   "mode": "normal",
   "notice": "",
@@ -183,24 +183,24 @@
       "until": "2026-12-31T09:35:00+09:00"
     },
     {
-      "id": "cb42029d39",
+      "id": "99807b4cfe",
       "cat": "society",
-      "title": "12세 초등학생이 담배 피우는 드라마…OTT에선 왜 가능할까",
-      "summary": "이달 11일 처음 공개된 넷플릭스 시리즈 '천천히 강렬하게'에선 열두 살의 초등학생들이 능숙하게 담배 연기를 ...",
-      "source": "연합뉴스",
+      "title": "중국, AI 종합법 제정 착수...산업 육성·안전 규제 통합",
+      "summary": "중국이 AI 산업 육성과 안전 규제를 아우르는 종합법 제정에 나섰다.",
+      "source": "AI타임스",
       "date": "2026-12-28",
-      "link": "https://www.yna.co.kr/view/AKR20261227026800005",
-      "until": "2026-12-31T10:24:08+09:00"
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218940",
+      "until": "2026-12-31T17:03:00+09:00"
     },
     {
-      "id": "2c8a29ec87",
+      "id": "6fe16cb5a3",
       "cat": "economy",
-      "title": "오픈AI, 첫 AI 기기 오프라인 판매 준비...한국서도 인력 채용",
-      "summary": "오픈AI가 내년 첫 AI 기기 출시를 앞두고 오프라인 판매를 준비하고 있으며, 한국과 일본에서도 하드웨어 마케팅 전담 인력을 채용하고 있다.",
-      "source": "AI타임스",
-      "date": "2026-12-25",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=218871",
-      "until": "2026-12-28T18:01:00+09:00"
+      "title": "김상욱 울산시장 “소상공인 안전망 구축과 노동 중심 산업 인공지능 전환에 주력할 것”",
+      "summary": "김상욱 울산시장이 28일 울산시청 프레스센터에서 열린 신년 기자간담회에서 내년도 주요사업에 대해 설명하고 있다.",
+      "source": "경향신문",
+      "date": "2026-12-28",
+      "link": "https://www.khan.co.kr/article/202612281640011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+      "until": "2026-12-31T16:40:00+09:00"
     },
     {
       "id": "ec5092d0ab",
