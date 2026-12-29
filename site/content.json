@@ -1,6 +1,6 @@
 {
-  "version": 207,
-  "publishedAt": "2026-12-29T02:05:02+09:00",
+  "version": 208,
+  "publishedAt": "2026-12-29T13:20:05+09:00",
   "appVersion": "0.9.16",
   "mode": "normal",
   "notice": "",
@@ -173,44 +173,44 @@
   },
   "news": [
     {
-      "id": "2f47905c35",
+      "id": "bafa0772d2",
       "cat": "tech",
-      "title": "머스크, '그록 4.8' 성능 공개...종합 지능 순위 26위서 6위로 껑충",
-      "summary": "일론 머스크 CEO가 출시를 앞둔 '그록 4.8'의 내부 성능 평가 결과를 공개했다.",
+      "title": "힌튼, 고성능 오픈 모델 금지 촉구...\"내년 AI판 체르노빌 위험\"",
+      "summary": "'AI의 대부'로 불리는 제프리 힌튼 토론토대학교 명예교수가 고성능 AI 모델의 가중치 공개를 금지할 것을 촉구했다.",
       "source": "AI타임스",
-      "date": "2026-12-28",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=218906",
-      "until": "2026-12-31T09:35:00+09:00"
+      "date": "2026-12-29",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218961",
+      "until": "2027-01-01T11:34:00+09:00"
     },
     {
-      "id": "99807b4cfe",
+      "id": "e7b6ce690b",
       "cat": "society",
-      "title": "중국, AI 종합법 제정 착수...산업 육성·안전 규제 통합",
-      "summary": "중국이 AI 산업 육성과 안전 규제를 아우르는 종합법 제정에 나섰다.",
-      "source": "AI타임스",
-      "date": "2026-12-28",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=218940",
-      "until": "2026-12-31T17:03:00+09:00"
+      "title": "중기중앙회, 최고경영자과정 교육생 모집…AI 실무 교육 강화",
+      "summary": "중소기업중앙회는 중소기업의 혁신과 성장을 이끌 경영 인재를 양성하기 위해 'KBIZ AMP 최고경영자과정' 제...",
+      "source": "연합뉴스",
+      "date": "2026-12-29",
+      "link": "https://www.yna.co.kr/view/AKR20261229033200030",
+      "until": "2027-01-01T09:11:48+09:00"
     },
     {
-      "id": "dfdb9028b8",
+      "id": "9a9e27300c",
       "cat": "economy",
-      "title": "\"AI에 일자리를 빼앗기다\"...일본 올해의 신조어 '규라레루'",
-      "summary": "AI에 일자리를 빼앗긴다는 뜻의 일본어 신조어 '규라레루'가 일본 올해의 신조어로 선정됐다.",
-      "source": "AI타임스",
-      "date": "2026-12-28",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=218926",
-      "until": "2026-12-31T15:35:00+09:00"
+      "title": "대학생 2만명에 AI강좌 지원 구글코리아…청년도약 기업 사례집",
+      "summary": "한국경영자총협회는 고용노동부와 함께 '청년도약 멤버십 신규·우수기업 사례집'을 29일 발간했다고 밝혔다.",
+      "source": "연합뉴스",
+      "date": "2026-12-29",
+      "link": "https://www.yna.co.kr/view/AKR20261228145500003",
+      "until": "2027-01-01T11:00:13+09:00"
     },
     {
-      "id": "ec5092d0ab",
+      "id": "b69dacf216",
       "cat": "science",
-      "title": "AI가 만들어낸 가짜 논문 인용 급증...동료 평가도 절반 가까이 놓쳐",
-      "summary": "AI가 존재하지 않는 논문을 참고문헌으로 만들어내는 사례가 급증하고 있다.",
+      "title": "오픈AI, 안전 문제 제기한 연구원에 승진 불이익 의혹...회사 측은 부인",
+      "summary": "오픈AI가 AI 모델의 안전성 문제를 제기한 연구원에게 승진 불이익을 주려 했다는 전직 연구원의 진술이 나왔다.",
       "source": "AI타임스",
-      "date": "2026-12-27",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=218895",
-      "until": "2026-12-30T16:52:00+09:00"
+      "date": "2026-12-29",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218960",
+      "until": "2027-01-01T12:22:00+09:00"
     }
   ],
   "promoSound": true,
